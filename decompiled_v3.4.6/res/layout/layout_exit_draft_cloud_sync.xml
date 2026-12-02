@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="32.0dip">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="?item_text_color" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/exit_canvas_title" android:layout_weight="1.0" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/cloud_sync_switch_container" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="12.0dip">
+            <TextView android:textSize="@dimen/sp_14" android:textColor="?paint_setting_item_sub_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cloud_sync" />
+            <androidx.appcompat.widget.SwitchCompat android:theme="?switchStyle" android:id="@id/cloud_sync_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="@dimen/sp_15" android:textColor="?words_text_color" android:id="@id/tv_cloud_sync_message" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:maxLines="2" />
+</LinearLayout>

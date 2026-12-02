@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="62.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <TextView android:textSize="17.0sp" android:textColor="#ff000000" android:id="@id/ms_notification_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="Download the app..." />
+        <ProgressBar android:id="@id/ms_notification_pregressBar" android:layout_width="fill_parent" android:layout_height="4.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="10.0dip" style="@android:style/Widget.ProgressBar.Horizontal" />
+        <LinearLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="3.0dip" android:layout_marginRight="10.0dip">
+            <TextView android:textSize="12.0sp" android:textColor="#ff000000" android:id="@id/ms_notification_progressText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0%" />
+            <TextView android:layout_width="0.0dip" android:layout_height="1.0dip" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:id="@id/ms_notification_pause" android:background="@drawable/ms_bg_button_blue" android:paddingLeft="5.0dip" android:paddingTop="3.0dip" android:paddingRight="5.0dip" android:paddingBottom="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="pause" />
+            <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:id="@id/ms_notification_cancel" android:background="@drawable/ms_bg_button_blue" android:paddingLeft="5.0dip" android:paddingTop="3.0dip" android:paddingRight="5.0dip" android:paddingBottom="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="Cancel" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@id/ms_notification_rootView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="120.0dip" />
+</RelativeLayout>
