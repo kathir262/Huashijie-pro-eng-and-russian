@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/hw_db_click_switch_eraser" android:orderInCategory="100" android:title="Switch Tool / Eraser" app:showAsAction="never" />
+    <item android:id="@id/hw_db_click_switch_last_tool" android:orderInCategory="100" android:title="Switch Current / Previous Tool" app:showAsAction="never" />
+    <item android:id="@id/hw_db_click_color_tool" android:orderInCategory="100" android:title="Color Panel" app:showAsAction="never" />
+    <item android:id="@id/hw_db_click_color_picker" android:orderInCategory="100" android:title="Eyedropper" app:showAsAction="never" />
+    <item android:id="@id/hw_db_click_layer_mgr" android:orderInCategory="100" android:title="Layers Panel" app:showAsAction="never" />
+    <item android:id="@id/hw_db_click_flip_canvas" android:orderInCategory="100" android:title="Flip Canvas" app:showAsAction="never" />
+    <item android:id="@id/more_fast_tools" android:orderInCategory="100" android:title="More Tools" app:showAsAction="never" />
+    <item android:id="@id/hw_db_click_close" android:orderInCategory="100" android:title="Disabled" app:showAsAction="never" />
+</menu>

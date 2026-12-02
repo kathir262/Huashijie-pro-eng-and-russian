@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/bd_oauth_sdk_transparent" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:background="@drawable/bd_oauth_sdk_account_manager_list_background_selector" android:padding="4.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="24.0dip" android:layout_marginRight="24.0dip">
+        <ListView android:id="@id/sapi_dialog_list_container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:minHeight="64.0dip" />
+    </LinearLayout>
+</LinearLayout>

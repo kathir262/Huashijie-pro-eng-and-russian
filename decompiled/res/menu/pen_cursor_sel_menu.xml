@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/not_show" android:orderInCategory="100" android:title="Hidden" app:showAsAction="never" />
+    <item android:id="@id/paint_show" android:orderInCategory="100" android:title="Draw Only" app:showAsAction="never" />
+    <item android:id="@id/hover_show" android:orderInCategory="100" android:title="Hover Only" app:showAsAction="never" />
+    <item android:id="@id/paint_and_hover_show" android:orderInCategory="100" android:title="Draw &amp; Hover" app:showAsAction="never" />
+</menu>

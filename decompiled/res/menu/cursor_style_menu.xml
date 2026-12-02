@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/circle" android:orderInCategory="100" android:title="round" app:showAsAction="never" />
+    <item android:id="@id/outline" android:orderInCategory="100" android:title="outline" app:showAsAction="never" />
+    <item android:id="@id/shape_color" android:orderInCategory="100" android:title="shape color" app:showAsAction="never" />
+    <item android:id="@id/brush_defined" android:orderInCategory="100" android:title="Brush customization" app:showAsAction="never" />
+</menu>
