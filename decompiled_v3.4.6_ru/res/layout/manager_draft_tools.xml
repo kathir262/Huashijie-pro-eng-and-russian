@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip">
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/deleteLastNLayout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/deleteLastN" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_checkbox_unselected" />
+            <TextView android:textSize="12.0sp" android:textColor="?item_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="Удалить последние N записей" />
+        </LinearLayout>
+        <EditText android:textSize="11.0sp" android:textColor="?item_text_color" android:textColorHint="?words_text_color" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/inputN" android:layout_width="wrap_content" android:layout_height="40.0dip" android:minWidth="100.0dip" android:hint="Click to enter N value" android:maxLines="1" android:maxLength="6" android:inputType="number" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/currentPlaceLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="5.0dip">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/currentPlace" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_checkbox_unselected" />
+        <TextView android:textSize="12.0sp" android:textColor="?item_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="Удалить процесс, стоящий за текущей игровой позицией" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/generateNewLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="5.0dip">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/generateNew" android:padding="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/ic_checkbox_unselected" />
+        <TextView android:textSize="12.0sp" android:textColor="?item_text_color" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="Создать новый черновик" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_gravity="center" android:id="@id/iv_pic_cardview" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cardBackgroundColor="?bg_color_new" app:cardCornerRadius="@dimen/dp_3" app:cardElevation="@dimen/dp_0" app:cardUseCompatPadding="false">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/imageView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="fitCenter" />
+    </androidx.cardview.widget.CardView>
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center|right|top" android:id="@id/checkbtn" android:padding="@dimen/dp_7" android:layout_width="36.0dip" android:layout_height="36.0dip" />
+    <TextView android:textSize="@dimen/sp_14" android:textColor="?time_text_color" android:layout_gravity="bottom|center" android:id="@id/tv_camera" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_30" android:text="камера" />
+    <androidx.cardview.widget.CardView android:layout_gravity="center|left|top" android:id="@id/gif_tag_iv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:elevation="0.0dip" app:cardCornerRadius="3.0dip">
+        <androidx.appcompat.widget.AppCompatImageView android:background="#ff888888" android:padding="3.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@mipmap/gif_tag" />
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

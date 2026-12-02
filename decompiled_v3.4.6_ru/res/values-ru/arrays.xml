@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="fill_pot_target">
+        <item>Текущий</item>
+        <item>Образец</item>
+        <item>Все слои</item>
+    </string-array>
+    <string-array name="photo_deformation_type">
+        <item>Стандарт</item>
+        <item>Свободно</item>
+        <item>Искажение</item>
+        <item>Деформация</item>
+    </string-array>
+    <string-array name="copy_target">
+        <item>Текущий слой</item>
+        <item>Новый слой</item>
+    </string-array>
+    <string-array name="filter_noise_type">
+        <item>Облака</item>
+        <item>Волны</item>
+        <item>Иглы</item>
+    </string-array>
+    <string-array name="filter_target">
+        <item>Тени</item>
+        <item>Полутона</item>
+        <item>Света</item>
+    </string-array>
+    <string-array name="brush_cursor_style">
+        <item>Скрыт</item>
+        <item>Круг</item>
+        <item>Контур</item>
+        <item>Цвет формы</item>
+    </string-array>
+    <string-array name="shape_rot_type">
+        <item>Выкл.</item>
+        <item>По штриху</item>
+        <item>Исходное</item>
+        <item>Нажим</item>
+        <item>Наклон</item>
+        <item>Ориентация</item>
+    </string-array>
+</resources>

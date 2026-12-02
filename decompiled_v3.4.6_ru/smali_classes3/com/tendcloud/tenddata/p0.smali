@@ -1,0 +1,223 @@
+.class public Lcom/tendcloud/tenddata/p0;
+.super Ljava/lang/Object;
+.source "td"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/tendcloud/tenddata/p0$b;
+    }
+.end annotation
+
+
+# static fields
+.field private static final a:Ljava/lang/String; = "https://api.talkingdata.com/adt/openapi/rest/socialSharing/getShortUrl/v2"
+
+.field private static final b:Ljava/lang/String; = "hAF3uVnSYyk2qN3trMjXFVsijBTGcR"
+
+.field private static c:Lcom/tendcloud/tenddata/p0;
+
+
+# instance fields
+.field private d:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    .line 2
+    iput-object v0, p0, Lcom/tendcloud/tenddata/p0;->d:Ljava/util/Map;
+
+    return-void
+.end method
+
+.method public static a()Lcom/tendcloud/tenddata/p0;
+    .locals 1
+
+    .line 4
+    new-instance v0, Lcom/tendcloud/tenddata/p0;
+
+    invoke-direct {v0}, Lcom/tendcloud/tenddata/p0;-><init>()V
+
+    return-object v0
+.end method
+
+.method public static synthetic a(Lcom/tendcloud/tenddata/p0;Lorg/json/JSONObject;Ljava/lang/String;)Ljava/lang/String;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lorg/json/JSONException;
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lcom/tendcloud/tenddata/p0;->a(Lorg/json/JSONObject;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private a(Lorg/json/JSONObject;Ljava/lang/String;)Ljava/lang/String;
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lorg/json/JSONException;
+        }
+    .end annotation
+
+    .line 8
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "pageUrl"
+
+    invoke-virtual {p1, v1}, Lorg/json/JSONObject;->get(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, "."
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "shortUrl"
+
+    .line 9
+    invoke-virtual {p1, v2}, Lorg/json/JSONObject;->get(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "is_retargeting"
+
+    .line 10
+    invoke-virtual {p1, v2}, Lorg/json/JSONObject;->get(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "hAF3uVnSYyk2qN3trMjXFVsijBTGcR"
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 11
+    invoke-static {p1}, Lcom/tendcloud/tenddata/v;->e(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public static synthetic a(Lcom/tendcloud/tenddata/p0;)Ljava/util/Map;
+    .locals 0
+
+    .line 2
+    iget-object p0, p0, Lcom/tendcloud/tenddata/p0;->d:Ljava/util/Map;
+
+    return-object p0
+.end method
+
+.method public static synthetic a(Lcom/tendcloud/tenddata/p0;Ljava/io/Closeable;)V
+    .locals 0
+
+    .line 3
+    invoke-direct {p0, p1}, Lcom/tendcloud/tenddata/p0;->a(Ljava/io/Closeable;)V
+
+    return-void
+.end method
+
+.method private a(Ljava/io/Closeable;)V
+    .locals 0
+
+    if-eqz p1, :cond_0
+
+    .line 6
+    :try_start_0
+    invoke-interface {p1}, Ljava/io/Closeable;->close()V
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p1
+
+    .line 7
+    invoke-virtual {p1}, Ljava/io/IOException;->printStackTrace()V
+
+    :cond_0
+    :goto_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Ljava/util/Map;)Lcom/tendcloud/tenddata/p0;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;)",
+            "Lcom/tendcloud/tenddata/p0;"
+        }
+    .end annotation
+
+    .line 5
+    iput-object p1, p0, Lcom/tendcloud/tenddata/p0;->d:Ljava/util/Map;
+
+    return-object p0
+.end method
+
+.method public getShortUrl(Lcom/tendcloud/tenddata/TDGenerateUrl;)V
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/Thread;
+
+    new-instance v1, Lcom/tendcloud/tenddata/p0$a;
+
+    invoke-direct {v1, p0, p1}, Lcom/tendcloud/tenddata/p0$a;-><init>(Lcom/tendcloud/tenddata/p0;Lcom/tendcloud/tenddata/TDGenerateUrl;)V
+
+    invoke-direct {v0, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
+
+    .line 2
+    invoke-virtual {v0}, Ljava/lang/Thread;->start()V
+
+    return-void
+.end method
