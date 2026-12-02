@@ -1,0 +1,81 @@
+.class public final Lbutterknife/runtime/R$id;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lbutterknife/runtime/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "id"
+.end annotation
+
+
+# static fields
+.field public static final action_container:I = 0x7f090052
+
+.field public static final action_divider:I = 0x7f090054
+
+.field public static final action_image:I = 0x7f090055
+
+.field public static final action_text:I = 0x7f09005b
+
+.field public static final actions:I = 0x7f09005c
+
+.field public static final async:I = 0x7f0900d0
+
+.field public static final blocking:I = 0x7f09021e
+
+.field public static final chronometer:I = 0x7f0902cd
+
+.field public static final forever:I = 0x7f0904cb
+
+.field public static final icon:I = 0x7f09055a
+
+.field public static final icon_group:I = 0x7f09055d
+
+.field public static final info:I = 0x7f09059d
+
+.field public static final italic:I = 0x7f0905ab
+
+.field public static final line1:I = 0x7f090701
+
+.field public static final line3:I = 0x7f090703
+
+.field public static final normal:I = 0x7f09093f
+
+.field public static final notification_background:I = 0x7f090945
+
+.field public static final notification_main_column:I = 0x7f090946
+
+.field public static final notification_main_column_container:I = 0x7f090947
+
+.field public static final right_icon:I = 0x7f090a63
+
+.field public static final right_side:I = 0x7f090a65
+
+.field public static final tag_transition_group:I = 0x7f090c0b
+
+.field public static final tag_unhandled_key_event_manager:I = 0x7f090c0c
+
+.field public static final tag_unhandled_key_listeners:I = 0x7f090c0d
+
+.field public static final text:I = 0x7f090c30
+
+.field public static final text2:I = 0x7f090c32
+
+.field public static final time:I = 0x7f090c76
+
+.field public static final title:I = 0x7f090c7c
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

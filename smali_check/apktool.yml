@@ -1,0 +1,87 @@
+version: 2.10.0
+apkFileName: base.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  tag: null
+sdkInfo:
+packageInfo:
+  forcedPackageId: null
+  renameManifestPackage: null
+versionInfo:
+  versionCode: null
+  versionName: null
+resourcesAreCompressed: false
+sharedLibrary: false
+sparseResources: false
+unknownFiles:
+  DebugProbesKt.bin: 8
+  androidsupportmultidexversion.txt: 8
+  kotlin-tooling-metadata.json: 8
+  net/jpountz/util/darwin/aarch64/liblz4-java.dylib: 8
+  net/jpountz/util/darwin/x86_64/liblz4-java.dylib: 8
+  okhttp3/internal/publicsuffix/publicsuffixes.gz: 8
+  org.minidns/version: 8
+  org/jsoup/nodes/entities-base.properties: 8
+  org/jsoup/nodes/entities-full.properties: 8
+doNotCompress:
+- resources.arsc
+- lib/arm64-v8a/libAudioLib.so
+- lib/arm64-v8a/libCtaApiLib.so
+- lib/arm64-v8a/libPaintLib.so
+- lib/arm64-v8a/libavcodec.so
+- lib/arm64-v8a/libavfilter.so
+- lib/arm64-v8a/libavformat.so
+- lib/arm64-v8a/libavutil.so
+- lib/arm64-v8a/libc++_shared.so
+- lib/arm64-v8a/libcolormanager.so
+- lib/arm64-v8a/libcommonV2DevInfo.so
+- lib/arm64-v8a/libestimate_interface.so
+- lib/arm64-v8a/libfntvcrash.so
+- lib/arm64-v8a/libforecast.so
+- lib/arm64-v8a/libglide-webp.so
+- lib/arm64-v8a/libjpeg.so
+- lib/arm64-v8a/liblcms2.so
+- lib/arm64-v8a/libmarsxlog.so
+- lib/arm64-v8a/liboctopus.so
+- lib/arm64-v8a/libpng.so
+- lib/arm64-v8a/libsecsdk.so
+- lib/arm64-v8a/libswresample.so
+- lib/arm64-v8a/libswscale.so
+- lib/arm64-v8a/libtiff.so
+- lib/arm64-v8a/libtiffsaver.so
+- lib/arm64-v8a/libtrack_prediction.so
+- lib/arm64-v8a/libwmAliAgainstId.so
+- lib/arm64-v8a/libxcrash.so
+- lib/arm64-v8a/libxcrash_dumper.so
+- lib/arm64-v8a/libzstd-jni-1.5.7-4.so
+- lib/armeabi-v7a/libAudioLib.so
+- lib/armeabi-v7a/libCtaApiLib.so
+- lib/armeabi-v7a/libPaintLib.so
+- lib/armeabi-v7a/libavcodec.so
+- lib/armeabi-v7a/libavfilter.so
+- lib/armeabi-v7a/libavformat.so
+- lib/armeabi-v7a/libavutil.so
+- lib/armeabi-v7a/libc++_shared.so
+- lib/armeabi-v7a/libcolormanager.so
+- lib/armeabi-v7a/libcommonV2DevInfo.so
+- lib/armeabi-v7a/libestimate_interface.so
+- lib/armeabi-v7a/libglide-webp.so
+- lib/armeabi-v7a/libjpeg.so
+- lib/armeabi-v7a/liblcms2.so
+- lib/armeabi-v7a/libmarsxlog.so
+- lib/armeabi-v7a/liboctopus.so
+- lib/armeabi-v7a/libpng.so
+- lib/armeabi-v7a/libsecsdk.so
+- lib/armeabi-v7a/libswresample.so
+- lib/armeabi-v7a/libswscale.so
+- lib/armeabi-v7a/libtiff.so
+- lib/armeabi-v7a/libtiffsaver.so
+- lib/armeabi-v7a/libwmAliAgainstId.so
+- lib/armeabi-v7a/libxcrash.so
+- lib/armeabi-v7a/libxcrash_dumper.so
+- lib/armeabi-v7a/libzstd-jni-1.5.7-4.so
+- png
+- jpg
+- webp
+- gif
