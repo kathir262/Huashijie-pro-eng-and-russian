@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?main_found_topbar_bg_color" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.huanci.hsjpro.views.TopBar android:id="@id/topbar" android:background="?main_found_topbar_bg_color" android:layout_width="fill_parent" android:layout_height="@dimen/top_bar_height" app:showType="showText" app:textRight="@string/finish" app:title="Publishing settings" />
+    <LinearLayout android:orientation="vertical" android:id="@id/contentView" android:background="?main_found_item_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/topbar">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="?bold_text_color" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_double_normal" android:text="visibility" />
+        <RadioGroup android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal" android:layout_marginBottom="@dimen/margin_normal">
+            <androidx.appcompat.widget.AppCompatRadioButton android:theme="?radiobutton_style" android:textSize="@dimen/sp_15" android:textColor="?item_text_color" android:id="@id/radioButton_public" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="Visible to everyone" />
+            <androidx.appcompat.widget.AppCompatRadioButton android:theme="?radiobutton_style" android:textSize="@dimen/sp_15" android:textColor="?item_text_color" android:id="@id/radioButton_fans" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal" android:text="Visible to fans" />
+            <androidx.appcompat.widget.AppCompatRadioButton android:theme="?radiobutton_style" android:textSize="@dimen/sp_15" android:textColor="?item_text_color" android:id="@id/radioButton_double" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal" android:text="Visible interrelationship" />
+            <androidx.appcompat.widget.AppCompatRadioButton android:theme="?radiobutton_style" android:textSize="@dimen/sp_15" android:textColor="?item_text_color" android:id="@id/radioButton_private" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal" android:text="Visible only to yourself" />
+        </RadioGroup>
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="?bold_text_color" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_40" android:text="Release time" />
+        <androidx.appcompat.widget.AppCompatRadioButton android:theme="?radiobutton_style" android:textSize="@dimen/sp_15" android:textColor="?item_text_color" android:id="@id/rb_publish_now" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal" android:checked="true" android:text="Publish immediately" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_publish_schedule" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal">
+            <androidx.appcompat.widget.AppCompatRadioButton android:theme="?radiobutton_style" android:textSize="@dimen/sp_15" android:textColor="?item_text_color" android:id="@id/rb_publish_schedule" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Timing" android:alpha="0.6" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?item_text_color" android:id="@id/tv_schdule_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="(optional for members)" android:alpha="0.6" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_time" android:background="?android:selectableItemBackground" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatRadioButton android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_14" android:textColor="#ff646464" android:id="@id/tv_time" android:layout_width="fill_parent" android:layout_height="wrap_content" android:drawableRight="@drawable/ic_clock" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

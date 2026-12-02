@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/manga_drawer_root"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Floating Draggable Circle "M" (Visible when window is minimized) -->
+    <FrameLayout
+        android:id="@+id/manga_floating_circle"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_manga_floating_circle"
+        android:elevation="16dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tv_manga_circle_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="4dp"
+            android:text="M"
+            android:textColor="#ffffff"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_manga_circle_page"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="3dp"
+            android:text="1"
+            android:textColor="#0080ff"
+            android:textSize="9sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <!-- Floating Manga Studio Window -->
+    <RelativeLayout
+        android:id="@+id/manga_floating_window"
+        android:layout_width="115dp"
+        android:layout_height="wrap_content"
+        android:clipChildren="false">
+
+        <!-- The Dark Panel -->
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_manga_floating_window"
+            android:elevation="14dp"
+            android:paddingBottom="6dp">
+
+            <!-- Top Header Drag Bar -->
+            <RelativeLayout
+                android:id="@+id/manga_window_header"
+                android:layout_width="fill_parent"
+                android:layout_height="36dp"
+                android:paddingLeft="12dp"
+                android:paddingRight="8dp">
+
+                <!-- Subtle Top Center Drag Handle Pill -->
+                <View
+                    android:id="@+id/iv_manga_drag_handle"
+                    android:layout_width="26dp"
+                    android:layout_height="3dp"
+                    android:layout_alignParentTop="true"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="4dp"
+                    android:background="@drawable/bg_manga_drag_handle" />
+
+                <TextView
+                    android:id="@+id/tv_manga_header_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:layout_centerVertical="true"
+                    android:text="Manga"
+                    android:textColor="#ffffff"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/btn_manga_close_window"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:scaleType="centerInside"
+                    android:tint="#8e8e93"
+                    android:src="@drawable/ic_mtrl_chip_close_circle" />
+            </RelativeLayout>
+
+            <!-- Scrollable Page Container -->
+            <ScrollView
+                android:id="@+id/manga_scroll_view"
+                android:layout_width="fill_parent"
+                android:layout_height="340dp"
+                android:overScrollMode="never"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/manga_pages_container"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center_horizontal"
+                    android:paddingTop="2dp"
+                    android:paddingBottom="4dp" />
+            </ScrollView>
+
+            <!-- Centered New Page Action Button -->
+            <LinearLayout
+                android:id="@+id/btn_manga_add_page"
+                android:layout_width="fill_parent"
+                android:layout_height="32dp"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:background="?android:selectableItemBackground">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="New page"
+                    android:textColor="#9e9ea6"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- Bottom Resize Pill Handle (Stretch / Shrink Height) -->
+            <LinearLayout
+                android:id="@+id/manga_bottom_resize_handle"
+                android:layout_width="fill_parent"
+                android:layout_height="16dp"
+                android:gravity="center"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp">
+
+                <View
+                    android:layout_width="32dp"
+                    android:layout_height="3dp"
+                    android:background="@drawable/bg_manga_bottom_resize" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Right Blue 3-Dots Handle (Layered on top at right edge) -->
+        <LinearLayout
+            android:id="@+id/manga_col_toggle_handle"
+            android:layout_width="16dp"
+            android:layout_height="44dp"
+            android:layout_alignParentRight="true"
+            android:layout_centerVertical="true"
+            android:elevation="16dp"
+            android:gravity="center"
+            android:padding="2dp">
+
+            <LinearLayout
+                android:layout_width="7dp"
+                android:layout_height="26dp"
+                android:background="@drawable/bg_manga_blue_pill"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <View
+                    android:layout_width="2.5dp"
+                    android:layout_height="2.5dp"
+                    android:background="@drawable/bg_manga_white_dot" />
+
+                <View
+                    android:layout_width="2.5dp"
+                    android:layout_height="2.5dp"
+                    android:layout_marginTop="3dp"
+                    android:background="@drawable/bg_manga_white_dot" />
+
+                <View
+                    android:layout_width="2.5dp"
+                    android:layout_height="2.5dp"
+                    android:layout_marginTop="3dp"
+                    android:background="@drawable/bg_manga_white_dot" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </RelativeLayout>
+</FrameLayout>

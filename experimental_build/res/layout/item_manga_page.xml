@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/manga_page_root"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="3dp">
+
+    <FrameLayout
+        android:id="@+id/manga_thumb_frame"
+        android:layout_width="84dp"
+        android:layout_height="116dp"
+        android:background="@drawable/bg_manga_card_normal">
+
+        <ImageView
+            android:id="@+id/manga_page_thumb"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_margin="3dp"
+            android:scaleType="centerCrop"
+            android:background="#28282c" />
+
+        <TextView
+            android:id="@+id/manga_page_badge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|right"
+            android:layout_margin="5dp"
+            android:background="#d018181c"
+            android:paddingLeft="5dp"
+            android:paddingRight="5dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:textColor="#ffffff"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:text="P. 1" />
+    </FrameLayout>
+</LinearLayout>

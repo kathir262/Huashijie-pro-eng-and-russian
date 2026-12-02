@@ -1,0 +1,21 @@
+.class public Lo00OO0oo/o00O0O0O;
+.super Ljava/lang/Object;
+.source "UserLoginEvent.java"
+
+
+# instance fields
+.field public OooO00o:I
+
+
+# direct methods
+.method public constructor <init>(I)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput p1, p0, Lo00OO0oo/o00O0O0O;->OooO00o:I
+
+    return-void
+.end method

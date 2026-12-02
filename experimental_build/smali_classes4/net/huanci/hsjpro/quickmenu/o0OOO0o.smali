@@ -1,0 +1,34 @@
+.class public final synthetic Lnet/huanci/hsjpro/quickmenu/o0OOO0o;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic OooO0o:Lnet/huanci/hsjpro/quickmenu/o000000O;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lnet/huanci/hsjpro/quickmenu/o000000O;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lnet/huanci/hsjpro/quickmenu/o0OOO0o;->OooO0o:Lnet/huanci/hsjpro/quickmenu/o000000O;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 1
+
+    iget-object v0, p0, Lnet/huanci/hsjpro/quickmenu/o0OOO0o;->OooO0o:Lnet/huanci/hsjpro/quickmenu/o000000O;
+
+    invoke-static {v0, p1}, Lnet/huanci/hsjpro/quickmenu/o000000O;->OooOoo0(Lnet/huanci/hsjpro/quickmenu/o000000O;Landroid/view/View;)V
+
+    return-void
+.end method
