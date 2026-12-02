@@ -1,0 +1,398 @@
+
+[Category: 勾线 -> ???]
+  硬笔 -> ???
+  二值笔 -> 1-Bit Pen
+  栖圆 -> ???
+  粘影 -> ???
+  隐川 -> ???
+  辅助 -> Auxiliary
+  舞线 -> ???
+  出墨 -> ???
+  指笔 -> ???
+  空心球 -> ???
+  钢笔 -> Pen
+  非白 -> ???
+  辅助 -> Auxiliary
+  未名 -> ???
+  枯线 -> ???
+  辅助 -> Auxiliary
+  墨屿 -> ???
+  远弥 -> ???
+  辅助 -> Auxiliary
+  微烬 -> ???
+  辅助 -> Auxiliary
+  宽辞 -> ???
+  藤条 -> ???
+  辅助 -> Auxiliary
+  像素笔 -> Pixel Pen
+
+[Category: 铅笔 -> Pencil]
+  HB铅笔 -> HB Pencil
+  艺术铅笔 -> ???
+  铅芯 -> ???
+  枫迹 -> ???
+  拙木 -> ???
+  油罐 -> ???
+  辅助 -> Auxiliary
+  简淡 -> ???
+  直铅 -> ???
+  辅助 -> Auxiliary
+  墨核 -> ???
+  墨核_1 -> ???
+  清绘 -> ???
+  灰度 -> ???
+  侧锋 -> ???
+  碎线 -> ???
+  清绘 -> ???
+  排线 -> ???
+
+[Category: 粉笔 -> Chalk]
+  粉尖 -> ???
+  落屑 -> ???
+  月漪 -> ???
+  确定6 -> ???
+  粉沙 -> ???
+  雪魄 -> ???
+  确定3 -> ???
+  粉排线 -> ???
+  辅助 -> Auxiliary
+  重影 -> ???
+  辅助 -> Auxiliary
+  刮蹭 -> ???
+  轻涂 -> ???
+
+[Category: 油画 -> Oil Paint]
+  起稿线 -> ???
+  辅助 -> Auxiliary
+  油墨滚轮 -> ???
+  辅助 -> Auxiliary
+  过期颜料 -> ???
+  辅助 -> Auxiliary
+  亚麻 -> ???
+  辅助 -> Auxiliary
+  交织 -> ???
+  石墨 -> Graphite
+  毛刷 -> Bristle Brush
+  稀油 -> ???
+  清透 -> ???
+  辅助 -> Auxiliary
+  燥痕 -> ???
+  辅助 -> Auxiliary
+  堆叠 -> ???
+  辅助 -> Auxiliary
+  重彩 -> Heavy Color
+  辅助 -> Auxiliary
+
+[Category: 3D -> ???]
+  奶油 -> Cream
+  投影 -> Shadow
+  奶油投影 -> Cream Shadow
+  影子 -> Shade
+  卡通 -> Cartoon
+  投影 -> Shadow
+  香蕉 -> Banana
+  投影 -> Shadow
+  彩色胶条 -> Color Tape
+  投影 -> Shadow
+  立体涂鸦 -> 3D Graffiti
+  投影 -> Shadow
+  积木 -> Building Blocks
+  投影 -> Shadow
+  透明气球 -> Transparent Balloon
+  透明气球 -> Transparent Balloon
+
+[Category: 描边 -> ???]
+  中空笔 -> Hollow Pen
+  压力空心 -> ???
+  辅助 -> Auxiliary
+  空心抖动 -> ???
+  颤动_1 -> ???
+  圆空心 -> ???
+  未命名 -> ???
+  双色圆头 -> ???
+  辅助 -> Auxiliary
+  双色粗轮廓 -> ???
+  辅助 -> Auxiliary
+  双色方头 -> ???
+  辅助 -> Auxiliary
+  双色斑点 -> ???
+  辅助 -> Auxiliary
+  空心卡通 -> ???
+  辅助 -> Auxiliary
+  像素轮廓 -> ???
+  辅助 -> Auxiliary
+  空心沙粒 -> ???
+  辅助 -> Auxiliary
+
+[Category: 马克 -> ???]
+  圆形马克 -> ???
+  立干 -> ???
+  普通马克笔 -> ???
+  溶汐 -> ???
+  平涂 -> ???
+  饱和 -> ???
+  辅助 -> Auxiliary
+  浸透 -> ???
+  辅助 -> Auxiliary
+  显色 -> ???
+  平涂 -> ???
+  辅助 -> Auxiliary
+  宽头马克 -> ???
+  丙烯 -> ???
+  辅助 -> Auxiliary
+  木浆 -> ???
+  辅助 -> Auxiliary
+
+[Category: 经典柳叶笔 -> Classic Willow Leaf]
+  经典柳叶笔 -> Classic Willow Leaf
+  描边柳叶 -> Outline Leaf
+  压感硬圆 -> Pressure Hard Round
+  细柳叶 -> Fine Leaf
+  池韵 -> Pond Rhythm
+  双色模糊 -> Two-Tone Blur
+  不透明软圆 -> Opaque Soft Round
+  模糊柳叶 -> Soft Blur
+  硬蜡笔 -> Hard Crayon
+  叠加描边 -> Overlay Outline
+  压感硬圆 -> Pressure Hard Round
+  放射对话框 -> Radial Burst
+  压感硬圆 -> Pressure Hard Round
+
+[Category: 纹理柳叶 -> Textured Leaf]
+  波点描边 -> Polka Dot Stroke
+  马克笔 -> Marker
+  麻布框 -> Burlap Frame
+  压感硬圆 -> Pressure Hard Round
+  颗粒填充 -> Grain Fill
+  压感硬圆 -> Pressure Hard Round
+  碎石 -> ???
+  压感硬圆 -> Pressure Hard Round
+  墨色填充 -> Ink Fill
+  池韵 -> Pond Rhythm
+  水彩填充 -> Watercolor Fill
+  枯槁 -> Withered
+  锯齿水彩 -> Jagged Watercolor
+  轻染 -> Light Wash
+  数字 -> Digital
+  马克笔 -> Marker
+  拼图 -> Jigsaw
+
+[Category: 漫画背景 -> Comic Background]
+  灰色网点 -> Gray Screentone
+  压感硬圆 -> Pressure Hard Round
+  棋盘 -> Checkerboard
+  压感硬圆 -> Pressure Hard Round
+  杂乱排线 -> Messy Hatching
+  压感硬圆 -> Pressure Hard Round
+  电子码 -> Digital Matrix
+  压感硬圆 -> Pressure Hard Round
+  漫画网点 -> Screentones
+  压感硬圆 -> Pressure Hard Round
+  网格 -> Grid
+  压感硬圆 -> Pressure Hard Round
+  平行线 -> Parallel Lines
+  压感硬圆 -> Pressure Hard Round
+  手工圆点 -> Hand-Drawn Dots
+  压感硬圆 -> Pressure Hard Round
+
+[Category: 漫画 -> ???]
+  圆线 -> ???
+  3号 -> ???
+  5号 -> ???
+  铜尖 -> ???
+  辅助 -> Auxiliary
+  釉青 -> ???
+  辅助 -> Auxiliary
+  双线 -> ???
+  三角 -> ???
+  羽纤 -> ???
+  毛线 -> ???
+  铅星 -> ???
+  辅助 -> Auxiliary
+  波点 -> ???
+  星点 -> ???
+  灰网 -> ???
+  波浪网格 -> ???
+  辅助 -> Auxiliary
+
+[Category: 颗粒 -> Grain]
+  喷漆 -> ???
+  极细 -> ???
+  小颗粒 -> ???
+  粗粒 -> ???
+  杂色颗粒 -> ???
+  稀疏颗粒 -> ???
+  杂色中颗粒 -> ???
+  粗糙颗粒 -> ???
+  斑驳彩粒 -> ???
+  定6_1 -> ???
+  干燥颗粒 -> ???
+  沉积颗粒 -> ???
+  辅助 -> Auxiliary
+  破碎颗粒 -> ???
+
+[Category: 水彩 -> Watercolor]
+  叶脉 -> ???
+  挫痕 -> ???
+  浮光 -> ???
+  水晕 -> ???
+  淡粉 -> ???
+  辅助 -> Auxiliary
+  纸青 -> ???
+  辅助 -> Auxiliary
+  洗色 -> ???
+  辅助 -> Auxiliary
+  沉色 -> ???
+  辅助 -> Auxiliary
+  苔痕 -> ???
+  辅助 -> Auxiliary
+  凝色 -> ???
+  辅助 -> Auxiliary
+  汀兰 -> ???
+  辅助 -> Auxiliary
+  柔灰 -> ???
+  辅助 -> Auxiliary
+  干染 -> ???
+  辅助 -> Auxiliary
+  双色晕染 -> ???
+  辅助 -> Auxiliary
+  浸渍 -> ???
+  辅助 -> Auxiliary
+  稀疏喷溅 -> ???
+  辅助 -> Auxiliary
+  喷溅 -> ???
+  辅助 -> Auxiliary
+
+[Category: 水墨 -> Ink Wash]
+  宣墨 -> ???
+  辅助 -> Auxiliary
+  青宣 -> ???
+  辅助 -> Auxiliary
+  沾水 -> ???
+  辅助 -> Auxiliary
+  沉序 -> ???
+  辅助 -> Auxiliary
+  沉砚 -> ???
+  辅助 -> Auxiliary
+  苍涩 -> ???
+  辅助 -> Auxiliary
+  孔隙 -> ???
+  苍茫 -> ???
+  辅助 -> Auxiliary
+  焦锋 -> ???
+  辅助 -> Auxiliary
+  焦粒 -> ???
+  辅助 -> Auxiliary
+  秋飞 -> ???
+  辅助 -> Auxiliary
+  笔影 -> ???
+  辅助 -> Auxiliary
+  干墨 -> ???
+  辅助 -> Auxiliary
+  颗粒染色 -> ???
+  辅助 -> Auxiliary
+  清水 -> ???
+  辅助 -> Auxiliary
+  干燥墨迹 -> ???
+  浸白 -> ???
+  滚轴 -> Roller
+  掺水滴墨 -> ???
+  沉砚 -> ???
+  霜豪 -> ???
+  辅助 -> Auxiliary
+
+[Category: 厚涂 -> ???]
+  竖实边 -> ???
+  半透明圆头 -> ???
+  软硬边 -> ???
+  椭圆 -> ???
+  软混色 -> ???
+  几何混色 -> ???
+  枯石 -> ???
+  辅助 -> Auxiliary
+  丝带肌理 -> ???
+  辅助 -> Auxiliary
+  碎屑 -> ???
+  辅助 -> Auxiliary
+  疏松 -> ???
+  辅助 -> Auxiliary
+  编织 -> ???
+  辅助 -> Auxiliary
+  铁墨 -> ???
+  辅助 -> Auxiliary
+  结晶 -> ???
+  辅助 -> Auxiliary
+  深褐 -> ???
+  辅助 -> Auxiliary
+  椭圆信息量 -> ???
+  短线 -> ???
+  辅助 -> Auxiliary
+  杂色 -> ???
+  辅助 -> Auxiliary
+  乱絮 -> ???
+  焦刷 -> ???
+  辅助 -> Auxiliary
+  发丝 -> ???
+
+[Category: 印象 -> ???]
+  砂茶 -> ???
+  辅助 -> Auxiliary
+  轻理 -> ???
+  辅助 -> Auxiliary
+  棉韧 -> ???
+  辅助 -> Auxiliary
+  星泽 -> ???
+  辅助 -> Auxiliary
+  纤纹 -> ???
+  辅助 -> Auxiliary
+  岩脉 -> ???
+  辅助 -> Auxiliary
+  古朴 -> ???
+  晶痕 -> ???
+  辅助 -> Auxiliary
+  夜光 -> ???
+  藤蔓 -> ???
+  辅助 -> Auxiliary
+  轻擦 -> ???
+  辅助 -> Auxiliary
+  结皮 -> ???
+  沉釉 -> ???
+  辅助 -> Auxiliary
+  拙趣 -> ???
+  辅助 -> Auxiliary
+  油润 -> ???
+  木炭 -> Charcoal
+  云絮 -> ???
+  凝滞 -> ???
+  确定3_1 -> ???
+  软芯 -> ???
+  辅助 -> Auxiliary
+
+[Category: 炭笔 -> ???]
+  软碳 -> ???
+  辅助 -> Auxiliary
+  虚廓 -> ???
+  暗砾 -> ???
+  辅助 -> Auxiliary
+  柳条 -> ???
+  辅助 -> Auxiliary
+  碳块 -> ???
+  浓烬 -> ???
+  辅助 -> Auxiliary
+  烟痕 -> ???
+  辅助 -> Auxiliary
+  半灰调 -> ???
+
+[Category: 圆头 -> ???]
+  压感硬圆 -> Pressure Hard Round
+  硬圆 -> ???
+  不透明硬圆 -> Opaque Hard Round
+  硬压感流量 -> Hard Pressure Flow
+  不透明软圆 -> Opaque Soft Round
+  软边圆 -> Soft Edge Round
+  压感软圆 -> Pressure Soft Round
+  软压感流量 -> Soft Pressure Flow
+  圆头描边 -> Round Stroke
+  硬圆混色 -> Hard Round Blend
+  软圆混色 -> Soft Round Blend
+  中等混色 -> ???

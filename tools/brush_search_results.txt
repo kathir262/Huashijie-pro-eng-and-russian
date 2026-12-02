@@ -1,0 +1,24 @@
+=== SEARCH RESULTS ===
+勾线: found in 1 files:
+  - build\apk\classes4.dex
+圆头: found in 1 files:
+  - build\apk\classes4.dex
+漫画: found in 1 files:
+  - build\apk\classes4.dex
+厚涂: found in 1 files:
+  - build\apk\classes4.dex
+印象: found in 0 files:
+炭笔: found in 0 files:
+马克: found in 2 files:
+  - assets\area.db
+  - build\apk\classes4.dex
+描边: found in 1 files:
+  - build\apk\classes4.dex
+非白: found in 0 files:
+未名: found in 0 files:
+枯线: found in 0 files:
+墨屿: found in 0 files:
+远弥: found in 0 files:
+微炽: found in 0 files:
+宽辞: found in 0 files:
+藤条: found in 0 files:
