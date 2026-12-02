@@ -1,6 +1,9 @@
-# Exclude v3.5.0 files and CLAUDE.md
+# Exclude v3.5.0 files, CLAUDE.md, and PNG screenshots
 CLAUDE.md
 decompiled_v3.5.0/
 *3.5.0*
 *v350*
 tools/__pycache__/
+/*.png
+/screenshots/*.png
+/tools/*.png
